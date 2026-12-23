@@ -6,6 +6,6 @@ export const safeParseInt = (number?: string): number | undefined => {
     return undefined;
   }
 
-  const int = parseInt(number);
+  const int = parseInt(number, 10);
   return isNaN(int) ? undefined : int;
 };
